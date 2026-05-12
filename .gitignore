@@ -1,0 +1,31 @@
+# Python junk
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets / API credentials
+.kaggle/
+kaggle.json
+access_token
+
+# Huge downloaded raw datasets
+data/downloaded_datasets/
+
+# Temporary imported Kaggle training images
+data/input/kaggle*.jpg
+data/input/local*.jpg
+data/input/bulk*.jpg
+
+# Optional: ignore the last model, keep best model
+models/checkpoints/cvd_confusion_cnn_last.pth
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+.vscode/
